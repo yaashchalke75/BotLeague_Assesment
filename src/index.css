@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Orbitron", "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --color-ink: #08090b;
+  --color-surface: #101114;
+  --color-surface-alt: #16171c;
+  --color-surface-card: #1b1c22;
+  --color-line: #2a2b32;
+  --color-graphite: #1a1919;
+
+  --color-brand: #e3241b;
+  --color-brand-dark: #b81810;
+  --color-gold: #d6a536;
+  --color-navy: #1c2b52;
+
+  --color-ash: #9a9ba3;
+  --color-ash-dim: #6b6c74;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-ink);
+    color: white;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    letter-spacing: 0.01em;
+  }
+}
+
+@layer utilities {
+  .diagonal-corner {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
