@@ -1,32 +1,70 @@
-# React + TypeScript + Vite
+# BotLeague Frontend Assessment
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This project is a frontend assessment built using **React.js**, **TypeScript**, and **Tailwind CSS**. It focuses on creating a responsive and modern user interface. This repository contains only the frontend implementation.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React.js
+- TypeScript
+- Tailwind CSS
+- Vite
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Follow the steps below to run the project locally.
 
-## Expanding the Oxlint configuration
+### 1. Clone the Repository
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+git clone <repository-url>
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### 2. Navigate to the Project Directory
+
+```bash
+cd <project-folder>
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+The application will start on the local development server. Open the URL shown in the terminal (typically `http://localhost:5173`) in your browser.
+
+## Project Structure
+
+```
+src/
+├── assets/
+├── components/
+├── data/
+├── pages/
+├── styles/
+├── App.tsx
+└── main.tsx
+```
+
+## Features
+
+- Responsive UI
+- Modern React with TypeScript
+- Tailwind CSS styling
+- Component-based architecture
+- Mobile-friendly design
+
+## Notes
+
+- This project includes **frontend implementation only**.
+- No backend or API integration is included as part of this assessment.
+
+## Author
+
+Yash Chalke
